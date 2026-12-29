@@ -152,6 +152,10 @@ scrcpy server on the device: screen capture and encoding
 Stop: Android app -> Termux -> kill the ws-scrcpy server
 ```
 
+## Contributing
+
+Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## License
 
 MIT License for Scrcpy Phone Mirror code. See [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
