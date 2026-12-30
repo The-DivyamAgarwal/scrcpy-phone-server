@@ -9,6 +9,14 @@ Android app to start and stop a ws-scrcpy server via Termux on the phone, for mi
 - Optional Access PIN and phone-unlock PIN
 - Access over Wi-Fi or Tailscale on port 8000
 
+## What's new in v2.0.2
+
+- Fixed Wi-Fi and Tailscale address detection
+- Live server status: Stopped, Starting, Running, and Stopping
+- Clear PIN option
+- Inherited PINs: PIN files stay on the phone and are never included in the APK or this repository
+- Installs side-by-side with the previous v1 app
+
 ## Requirements
 
 - Android phone
@@ -19,21 +27,23 @@ Android app to start and stop a ws-scrcpy server via Termux on the phone, for mi
 
 ## Get the app
 
+v2.0.2 is the latest version. v1.0 is the previous version.
+
 Both apps are required: scrcpy-phone-server and Termux. Install both on the Android phone, either directly on Android or from a computer with ADB.
 
 ### Android
 
-1. Download `Scrcpy-Phone-Mirror-v1.0.apk` from [Releases](https://github.com/The-DivyamAgarwal/scrcpy-phone-server/releases) and install it on the phone.
+1. Download `Scrcpy-Phone-Mirror-v2.0.2.apk` from [Releases](https://github.com/The-DivyamAgarwal/scrcpy-phone-server/releases) and install it on the phone.
 2. Download the Termux APK from the official latest Termux release at [https://github.com/termux/termux-app/releases/latest](https://github.com/termux/termux-app/releases/latest) and install it on the phone.
 
 ### Linux, Windows, macOS
 
 Install Android platform-tools (`adb`) on the computer first. Enable USB debugging on the phone, connect the phone to the computer, and accept the USB debugging prompt on the phone if shown.
 
-Download `Scrcpy-Phone-Mirror-v1.0.apk` from [Releases](https://github.com/The-DivyamAgarwal/scrcpy-phone-server/releases). Download the Termux APK from the official latest Termux release at [https://github.com/termux/termux-app/releases/latest](https://github.com/termux/termux-app/releases/latest). Then run both install commands:
+Download `Scrcpy-Phone-Mirror-v2.0.2.apk` from [Releases](https://github.com/The-DivyamAgarwal/scrcpy-phone-server/releases). Download the Termux APK from the official latest Termux release at [https://github.com/termux/termux-app/releases/latest](https://github.com/termux/termux-app/releases/latest). Then run both install commands:
 
 ```sh
-adb install Scrcpy-Phone-Mirror-v1.0.apk
+adb install Scrcpy-Phone-Mirror-v2.0.2.apk
 adb install <termux-apk-file>.apk
 ```
 
