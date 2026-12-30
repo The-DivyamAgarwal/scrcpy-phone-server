@@ -23,14 +23,14 @@ Both apps are required: scrcpy-phone-server and Termux. Install both on the Andr
 
 ### Android
 
-1. Download `Scrcpy-Phone-Mirror-v1.0.apk` from [Releases](https://github.com/divyam-builds/scrcpy-phone-server/releases) and install it on the phone.
+1. Download `Scrcpy-Phone-Mirror-v1.0.apk` from [Releases](https://github.com/The-DivyamAgarwal/scrcpy-phone-server/releases) and install it on the phone.
 2. Download the Termux APK from the official latest Termux release at [https://github.com/termux/termux-app/releases/latest](https://github.com/termux/termux-app/releases/latest) and install it on the phone.
 
 ### Linux, Windows, macOS
 
 Install Android platform-tools (`adb`) on the computer first. Enable USB debugging on the phone, connect the phone to the computer, and accept the USB debugging prompt on the phone if shown.
 
-Download `Scrcpy-Phone-Mirror-v1.0.apk` from [Releases](https://github.com/divyam-builds/scrcpy-phone-server/releases). Download the Termux APK from the official latest Termux release at [https://github.com/termux/termux-app/releases/latest](https://github.com/termux/termux-app/releases/latest). Then run both install commands:
+Download `Scrcpy-Phone-Mirror-v1.0.apk` from [Releases](https://github.com/The-DivyamAgarwal/scrcpy-phone-server/releases). Download the Termux APK from the official latest Termux release at [https://github.com/termux/termux-app/releases/latest](https://github.com/termux/termux-app/releases/latest). Then run both install commands:
 
 ```sh
 adb install Scrcpy-Phone-Mirror-v1.0.apk
@@ -65,7 +65,7 @@ Relies on:
 ### Get the code
 
 ```sh
-git clone https://github.com/divyam-builds/scrcpy-phone-server.git
+git clone https://github.com/The-DivyamAgarwal/scrcpy-phone-server.git
 cd scrcpy-phone-server
 ```
 
